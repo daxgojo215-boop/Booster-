@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">ApexGPU</string>
+    <string name="nav_cockpit">Cockpit</string>
+    <string name="nav_gpu_lab">GPU Lab</string>
+    <string name="nav_games">Games</string>
+    <string name="nav_specs">History</string>
+    <string name="turbo_mode_active">Turbo Active</string>
+    <string name="turbo_mode_idle">Standby</string>
+    <string name="boost_now">Activate Boost</string>
+    <string name="boost_disable">Disable Boost</string>
+    <string name="run_benchmark">Start 30s Benchmark</string>
+    <string name="stop_benchmark">Stop Test</string>
+    <string name="continuous_stress">Continuous Max</string>
+    <string name="games_filter_games">Games</string>
+    <string name="games_filter_all">All Apps</string>
+    <string name="games_search_hint">Search installed APKs…</string>
+    <string name="games_empty_title">No Games Detected</string>
+    <string name="games_empty_desc">Android did not classify any installed apps as games yet. Switch to All Apps to boost and launch any APK.</string>
+    <string name="boost_and_launch">Boost &amp; Launch</string>
+    <string name="no_benchmarks_title">No Benchmark Logs</string>
+    <string name="no_benchmarks_desc">Run a 30-second GPU Max benchmark in the GPU Lab to record real FPS, 1% lows, and thermal stability.</string>
+    <string name="clear_history">Clear All</string>
+    <string name="transparency_title">About Android Performance Limits</string>
+    <string name="transparency_body">On non-rooted Android devices, apps cannot overclock GPU/CPU hardware clocks or kill other apps forcefully. ApexGPU uses real Android APIs: high refresh-rate window hints, sustained performance mode, Do Not Disturb focus, cache trim, pre-launch thermal/RAM checks, and a real OpenGL ES shader stress benchmark.</string>
+</resources>
